@@ -1,0 +1,21 @@
+Job Title: Junior AI/ML Engineer
+Location: Gurugram (Hybrid)
+
+We are looking for a Junior AI/ML Engineer to join our analytics team. You will build and
+deploy machine learning models that process customer documents and text data.
+
+Responsibilities:
+- Build machine learning and NLP models using Python and Scikit-learn
+- Clean and analyse data with Pandas and NumPy
+- Develop REST APIs using Flask or FastAPI to serve models
+- Work with SQL databases and write efficient queries
+- Use Git for version control and Docker for deployment
+- Present findings clearly to the team
+
+Requirements:
+- B.Tech / B.E. in Computer Science or a related field
+- Strong knowledge of Python, Machine Learning and Natural Language Processing
+- Hands-on experience with Scikit-learn, Pandas and NumPy
+- Familiarity with Deep Learning frameworks such as TensorFlow or PyTorch
+- Good problem solving and communication skills
+- 0-2 years of experience
